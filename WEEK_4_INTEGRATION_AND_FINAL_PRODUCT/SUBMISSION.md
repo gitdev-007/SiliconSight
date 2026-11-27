@@ -6,15 +6,14 @@
 - **Demo Video / Slides Link (if any):**
 
 ## 1. End-to-End Verification Checklist
-- [ ] `streamlit run app.py` launches cleanly and all 5 tabs work.
-- [ ] Exported `siliconsight_report.json`, `siliconsight_report.html`, and `siliconsight_annotated.png`.
-- [ ] `python scripts/grade_submission.py --all` passes.
-- [ ] `pytest -v` passes 100%.
+- [ ] `streamlit run app.py` launches cleanly and all tabs work.
+- [ ] Exported JSON, HTML/PDF, and annotated die PNG reports work.
+- [ ] All team `pytest` unit & integration tests pass 100%.
 
 ## 2. Final System Metrics (Observed Only — Do Not Fabricate)
 - Total end-to-end pipeline latency (ms):
 - Week 2 benchmark F1 & recall:
-- Wafer-map pattern accuracy (4/4 synthetic maps):
+- Wafer-map pattern accuracy:
 
 ## 3. Retrospective Feedback for Mentor
 - What worked well in this 4-week project?

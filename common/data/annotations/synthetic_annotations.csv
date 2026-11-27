@@ -1,6 +1,0 @@
-pair_id,image_path,defect_id,x,y,width,height,defect_type,relevant_defect
-die_02_broken_wire,common/data/sample/synthetic_dataset/die_02_broken_wire.png,die_02_broken_wire_d01,191,443,30,34,broken_wire_bond,yes
-die_03_surface_scratch,common/data/sample/synthetic_dataset/die_03_surface_scratch.png,die_03_surface_scratch_d01,238,244,156,130,die_surface_scratch,yes
-die_04_solder_bridge,common/data/sample/synthetic_dataset/die_04_solder_bridge.png,die_04_solder_bridge_d01,146,256,36,94,solder_bridge_contamination,yes
-die_06_rotation_shift,common/data/sample/synthetic_dataset/die_06_rotation_shift.png,die_06_rotation_shift_d01,238,244,156,130,die_surface_scratch,yes
-die_07_edge_chipping,common/data/sample/synthetic_dataset/die_07_edge_chipping.png,die_07_edge_chipping_d01,430,385,46,90,die_edge_chipping,yes

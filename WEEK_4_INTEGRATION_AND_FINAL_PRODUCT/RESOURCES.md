@@ -1,14 +1,9 @@
-# Week 4 Resources — Product Integration, Reporting & CI
+# Week 4 Resources — System Integration, Reporting & Deployment
 
-Read and study these resources before starting [ASSIGNMENT.md](ASSIGNMENT.md):
+Study these resources before building the final integrated application:
 
-1. **Streamlit Interactive Dashboard Architecture**
-   - *Streamlit Documentation (Session State, Caching, Tabs, Downloads):* https://docs.streamlit.io/
-2. **Testing & Continuous Integration**
+1. **Interactive Web Application**
+   - *Streamlit Documentation (Layouts, Tabs, Session State, File Upload & Download):* https://docs.streamlit.io/
+2. **Testing & Reproducibility**
    - *pytest Documentation:* https://docs.pytest.org/
-   - *GitHub Actions Workflow:* `.github/workflows/tests.yml`
-3. **Codebase Modules to Inspect**
-   - `WEEK_4_INTEGRATION_AND_FINAL_PRODUCT/src/week4_pipeline.py`
-   - `WEEK_4_INTEGRATION_AND_FINAL_PRODUCT/final_application/app.py`
-   - `common/siliconsight/reporting.py`
-   - `app.py`
+   - *Structured Report Export:* Designing auditable JSON + printable HTML/PDF lot-inspection reports with SHA-256 image integrity hashes and explicit epistemic disclaimers.

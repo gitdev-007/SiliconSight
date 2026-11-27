@@ -1,9 +1,0 @@
-pair_id,osat_site_id,reference_path,inspection_path,capture_notes,defect_category,is_real_defect,license,split
-die_01_normal,SYNTH-OSAT-01,common/data/sample/reference_die.png,common/data/sample/synthetic_dataset/die_01_normal.png,"brightness=0,shift=(0, 0)",normal,no,MIT,train
-die_02_broken_wire,SYNTH-OSAT-01,common/data/sample/reference_die.png,common/data/sample/synthetic_dataset/die_02_broken_wire.png,"brightness=0,shift=(0, 0)",broken_wire_bond,yes,MIT,train
-die_03_surface_scratch,SYNTH-OSAT-01,common/data/sample/reference_die.png,common/data/sample/synthetic_dataset/die_03_surface_scratch.png,"brightness=0,shift=(0, 0)",die_surface_scratch,yes,MIT,val
-die_04_solder_bridge,SYNTH-OSAT-01,common/data/sample/reference_die.png,common/data/sample/synthetic_dataset/die_04_solder_bridge.png,"brightness=0,shift=(0, 0)",solder_bridge_contamination,yes,MIT,val
-die_05_lighting_overkill,SYNTH-OSAT-01,common/data/sample/reference_die.png,common/data/sample/synthetic_dataset/die_05_lighting_overkill.png,"brightness=24,shift=(0, 0)",harmless_lighting_overkill,no,MIT,test
-die_06_rotation_shift,SYNTH-OSAT-01,common/data/sample/reference_die.png,common/data/sample/synthetic_dataset/die_06_rotation_shift.png,"brightness=0,shift=(8, -6)",scratch_with_die_shift,yes,MIT,test
-die_07_edge_chipping,SYNTH-OSAT-01,common/data/sample/reference_die.png,common/data/sample/synthetic_dataset/die_07_edge_chipping.png,"brightness=0,shift=(0, 0)",die_edge_chipping,yes,MIT,test
-die_08_dust_overkill,SYNTH-OSAT-01,common/data/sample/reference_die.png,common/data/sample/synthetic_dataset/die_08_dust_overkill.png,"brightness=0,shift=(0, 0)",harmless_dust_overkill,no,MIT,test

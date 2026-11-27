@@ -1,12 +1,13 @@
-# Week 3 Assignment — Wafer-Map Yield Analytics & XAI
+# Week 3 Assignment — Wafer-Map Yield Analytics & Explainable AI
 
-1. **Study the material** in [RESOURCES.md](RESOURCES.md).
-2. **Create your branch:** `git checkout -b week-3/<your-name>`
-3. **Run & Extend Yield & XAI:**
-   - Run `python WEEK_3_YIELD_ANALYTICS_AND_EXPLAINABILITY/src/week3_yield_and_xai.py` across all 4 wafer maps in `common/data/sample/wafer_maps/`.
-   - Inspect `outputs/week3/week3_yield_xai.json` and audit the XAI feature deltas (`structural_drop`, `luminance_delta`, `edge_density_delta`).
-4. **Submit Your Feedback:** Fill in [SUBMISSION.md](SUBMISSION.md) with your wafer-map yield table, XAI audit, and blockers.
-5. **Verify Before Opening PR:**
-   ```bash
-   python scripts/grade_submission.py --week 3
-   ```
+Based on [RESOURCES.md](RESOURCES.md), build spatial wafer-map yield analytics and region-level XAI explanations:
+
+### Tasks
+1. **Create Your Branch:** `git checkout -b week-3/<your-name-or-team>`
+2. **Wafer-Map Spatial Pattern Classifier:**
+   - Implement yield calculation (`passing_dies / total_valid_dies`) and spatial pattern classification (`center_cluster`, `edge_ring`, `scratch`, `random`) on synthetic wafer maps and/or the public WM-811K dataset.
+3. **Explainable AI (XAI) for AOI Findings:**
+   - For every flagged defect region, compute interpretable local evidence (`structural_drop`, `luminance_delta`, `edge_density_delta`, and `uncertainty_factors` when alignment falls back or lighting shifts).
+   - Optionally generate Grad-CAM heatmaps if using a CNN classifier.
+4. **Submit Code + Feedback:**
+   - Fill out [SUBMISSION.md](SUBMISSION.md) with your wafer-map accuracy and XAI audit, then open a PR for mentor review.

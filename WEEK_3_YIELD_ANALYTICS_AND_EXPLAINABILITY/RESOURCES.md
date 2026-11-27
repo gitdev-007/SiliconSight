@@ -1,14 +1,10 @@
 # Week 3 Resources — Wafer-Map Yield & Explainable AI
 
-Read and study these resources before starting [ASSIGNMENT.md](ASSIGNMENT.md):
+Study these resources before starting [ASSIGNMENT.md](ASSIGNMENT.md):
 
-1. **Wafer-Map Failure Pattern Recognition**
+1. **Wafer-Map Spatial Failure Patterns**
    - *Wu et al., "Wafer Map Failure Pattern Recognition and Similarity Ranking for Large-Scale Data Sets" (IEEE TSM, 2015 — WM-811K):* https://ieeexplore.ieee.org/document/6932459
-   - *Spatial Yield Analysis Concepts:* Center clusters (thermal/etch non-uniformity), edge rings (CMP/clamping), and linear scratches (robot handling).
-2. **Industrial Anomaly Detection & Explainable AI (XAI)**
-   - *PatchCore (Roth et al., CVPR 2022):* https://arxiv.org/abs/2106.08265
-   - *Grad-CAM (Selvaraju et al., ICCV 2017):* https://arxiv.org/abs/1610.02391
-3. **Codebase Modules to Inspect**
-   - `common/siliconsight/wafer_analytics.py`
-   - `common/siliconsight/explainability.py`
-   - `common/data/sample/wafer_maps/`
+   - *Key Spatial Patterns:* Center cluster (thermal/etch non-uniformity), edge ring (CMP/clamping), linear scratch (robot wafer handling), and random defects.
+2. **Anomaly Detection & Explainable AI (XAI)**
+   - *Roth et al., "Towards Total Recall in Industrial Anomaly Detection (PatchCore)" (CVPR 2022):* https://arxiv.org/abs/2106.08265
+   - *Selvaraju et al., "Grad-CAM: Visual Explanations from Deep Networks" (ICCV 2017):* https://arxiv.org/abs/1610.02391

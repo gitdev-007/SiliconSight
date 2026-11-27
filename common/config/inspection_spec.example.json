@@ -1,8 +1,0 @@
-{
-  "package_id": "OSAT-QFN32-SIC-DEMO",
-  "technology": "SiC / Power MOSFET QFN-32 Packaging",
-  "expected_bond_wires": 16,
-  "max_allowable_defect_area_px": 900,
-  "overkill_filter_enabled": true,
-  "inspection_disclaimer": "Optical AOI flags candidate physical/packaging anomalies for engineering review. It does NOT replace electrical parametric, continuity, or burn-in testing."
-}

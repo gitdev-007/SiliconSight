@@ -1,7 +1,0 @@
-cff-version: 1.2.0
-title: "SiliconSight: AI-Driven Defect Inspection and Yield Analytics for Semiconductor Packaging (OSAT) and Power Electronics"
-message: "If you use this educational research repository, please cite it."
-type: software
-authors:
-  - name: "SiliconSight WiDS Research Team"
-license: MIT
