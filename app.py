@@ -1,9 +1,4 @@
-"""Root Streamlit launcher for RACKSIGHT.
-
-Delegates directly to the Week 4 integrated enterprise application so both
-`streamlit run app.py` and `streamlit run WEEK_4_INTEGRATION_AND_FINAL_PRODUCT/final_application/app.py`
-work seamlessly.
-"""
+"""Root Streamlit launcher for SiliconSight."""
 from pathlib import Path
 import runpy
 import sys

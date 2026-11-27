@@ -3,13 +3,13 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "racksight-ai"
-version = "0.2.0"
-description = "WiDS 6.0 Guided Research Prototype for Reference-Based Visual Data-Centre Rack Inspection"
+name = "siliconsight-ai"
+version = "0.1.0"
+description = "WiDS 6.0 Guided Research Prototype for AI-Driven Semiconductor Packaging (OSAT) Defect Inspection & Yield Analytics"
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
-authors = [{name = "RACKSIGHT WiDS Research Team"}]
+authors = [{name = "SiliconSight WiDS Research Team"}]
 dependencies = [
   "streamlit>=1.36,<2.0",
   "opencv-python-headless>=4.9,<5.0",
@@ -30,24 +30,19 @@ dev = [
 dl = [
   "torch>=2.2",
   "torchvision>=0.17",
-  "ultralytics>=8.1",
-]
-ocr = [
-  "pytesseract>=0.3.10",
-  "easyocr>=1.7",
 ]
 
 [tool.setuptools.packages.find]
 where = ["common"]
-include = ["racksight*"]
+include = ["siliconsight*"]
 
 [tool.pytest.ini_options]
 pythonpath = ["common", "."]
 testpaths = [
   "tests",
   "WEEK_1_FOUNDATIONS_AND_DATA/tests",
-  "WEEK_2_COMPONENT_DETECTION_AND_OCR/tests",
-  "WEEK_3_ANOMALY_DETECTION_AND_CONFIGURATION/tests",
+  "WEEK_2_DEFECT_DETECTION_AND_CLASSIFICATION/tests",
+  "WEEK_3_YIELD_ANALYTICS_AND_EXPLAINABILITY/tests",
   "WEEK_4_INTEGRATION_AND_FINAL_PRODUCT/tests",
 ]
 addopts = "-q"

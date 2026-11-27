@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "If you use this research starter kit, please cite it as an educational prototype."
-title: "RACKSIGHT: AI-assisted visual inspection of data-centre racks"
-version: 0.1.0
-date-released: 2026-11-27
+title: "SiliconSight: AI-Driven Defect Inspection and Yield Analytics for Semiconductor Packaging (OSAT) and Power Electronics"
+message: "If you use this educational research repository, please cite it."
+type: software
 authors:
-  - name: "RACKSIGHT WiDS research team"
+  - name: "SiliconSight WiDS Research Team"
+license: MIT

@@ -1,4 +1,4 @@
-name: RACKSIGHT CI Tests
+name: SiliconSight CI Tests
 on:
   push:
   pull_request:
@@ -20,4 +20,4 @@ jobs:
       - name: Verify sample data and CLI inspection
         run: |
           python scripts/create_sample_data.py
-          python scripts/run_inspection.py --reference common/data/sample/reference_rack.png --observed common/data/sample/inspection_rack.png --out-dir outputs/ci_check
+          python scripts/run_inspection.py --reference common/data/sample/reference_die.png --observed common/data/sample/inspection_die.png --out-dir outputs/ci_check
