@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "racksight-ai"
+version = "0.2.0"
+description = "WiDS 6.0 Guided Research Prototype for Reference-Based Visual Data-Centre Rack Inspection"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "RACKSIGHT WiDS Research Team"}]
+dependencies = [
+  "streamlit>=1.36,<2.0",
+  "opencv-python-headless>=4.9,<5.0",
+  "scikit-image>=0.22,<1.0",
+  "numpy>=1.26,<4.0",
+  "pandas>=2.1,<4.0",
+  "matplotlib>=3.8,<4.0",
+  "scikit-learn>=1.4,<2.0",
+  "Pillow>=10.0,<13.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0,<10.0",
+  "ruff>=0.5,<1.0",
+  "nbformat>=5.9,<6.0",
+]
+dl = [
+  "torch>=2.2",
+  "torchvision>=0.17",
+  "ultralytics>=8.1",
+]
+ocr = [
+  "pytesseract>=0.3.10",
+  "easyocr>=1.7",
+]
+
+[tool.setuptools.packages.find]
+where = ["common"]
+include = ["racksight*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["common", "."]
+testpaths = [
+  "tests",
+  "WEEK_1_FOUNDATIONS_AND_DATA/tests",
+  "WEEK_2_COMPONENT_DETECTION_AND_OCR/tests",
+  "WEEK_3_ANOMALY_DETECTION_AND_CONFIGURATION/tests",
+  "WEEK_4_INTEGRATION_AND_FINAL_PRODUCT/tests",
+]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"

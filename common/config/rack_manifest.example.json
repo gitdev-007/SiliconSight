@@ -1,0 +1,19 @@
+{
+  "rack_id": "RACK-SYNTH-A",
+  "site_id": "SYNTH-LAB-01",
+  "description": "Expected visible rack inventory for the bundled synthetic rack demo.",
+  "expected_components": [
+    {"asset_id": "SWITCH-01", "component_type": "switch", "rack_unit": "U38-U40", "required": true},
+    {"asset_id": "SERVER-01", "component_type": "server", "rack_unit": "U34-U36", "required": true},
+    {"asset_id": "SERVER-02", "component_type": "server", "rack_unit": "U30-U32", "required": true},
+    {"asset_id": "PATCH-01", "component_type": "patch_panel", "rack_unit": "U26-U28", "required": true},
+    {"asset_id": "SERVER-03", "component_type": "server", "rack_unit": "U22-U24", "required": true},
+    {"asset_id": "PDU-01", "component_type": "pdu", "rack_unit": "U10-U12", "required": true},
+    {"asset_id": "SERVER-04", "component_type": "server", "rack_unit": "U06-U08", "required": true}
+  ],
+  "expected_cables": [
+    {"cable_id": "CABLE-1", "color_family": "cyan", "side": "right"},
+    {"cable_id": "CABLE-2", "color_family": "orange", "side": "right"}
+  ],
+  "visual_inspection_disclaimer": "Visual verification checks visible presence and labels only. It never proves electrical continuity, network link status, or internal hardware health."
+}

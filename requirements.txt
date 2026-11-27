@@ -1,0 +1,16 @@
+# Core CPU-compatible dependencies (suitable for a normal student laptop)
+streamlit>=1.36,<2.0
+opencv-python-headless>=4.9,<5.0
+scikit-image>=0.22,<1.0
+numpy>=1.26,<4.0
+pandas>=2.1,<4.0
+matplotlib>=3.8,<4.0
+scikit-learn>=1.4,<2.0
+Pillow>=10.0,<13.0
+
+# Optional Deep Learning & OCR (uncomment if needed; GPU optional)
+# torch>=2.2
+# torchvision>=0.17
+# ultralytics>=8.1
+# pytesseract>=0.3.10
+# easyocr>=1.7
