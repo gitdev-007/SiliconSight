@@ -1,15 +1,14 @@
 # Week 3 — Wafer-Map Yield Analytics & Explainable AI (XAI)
 
-**Time Allocation:** 6–8 hours | **Format:** Guided Independent Study
+**Milestone:** Spatial wafer-map yield classification and region-level XAI explanations.
 
-## 1. Week Objectives
-- Analyze 2D wafer-map defect spatial patterns (`center_cluster`, `edge_ring`, `linear_or_mixed_scratch`, `random_low_defect`) and compute die yield %.
-- Generate per-defect XAI explanations (`structural_drop`, `luminance_delta`, `edge_density_delta`, `uncertainty_factors`).
-- Correlate optical packaging anomalies with lot-level yield risk while maintaining strict epistemic boundaries.
+- **Resources:** [RESOURCES.md](RESOURCES.md)
+- **Assignment:** [ASSIGNMENT.md](ASSIGNMENT.md)
+- **Starter / Reference Code:** [src/week3_yield_and_xai.py](src/week3_yield_and_xai.py)
+- **Tests:** [tests/test_week3.py](tests/test_week3.py)
 
-## 2. Code Execution Commands
+## Run & Verify
 ```bash
 python WEEK_3_YIELD_ANALYTICS_AND_EXPLAINABILITY/src/week3_yield_and_xai.py
-python WEEK_3_YIELD_ANALYTICS_AND_EXPLAINABILITY/exercises/exercises_week3.py
-pytest WEEK_3_YIELD_ANALYTICS_AND_EXPLAINABILITY/tests
+pytest WEEK_3_YIELD_ANALYTICS_AND_EXPLAINABILITY/tests -v
 ```

@@ -1,10 +1,10 @@
-# Mentor Guide — SiliconSight (WiDS 6.0 Guided Project)
+# Mentor Guide — SiliconSight (WiDS 6.0 Collaborative Project)
 
 ## Format
-4-week guided independent research project for **6–8 mentees** (6–8 hours/week). Each mentee follows the 4-week core curriculum and owns one individual semiconductor AOI / yield-analytics track in [STUDENT_GUIDE.md](STUDENT_GUIDE.md).
+4-week **collaborative engineering & research project** for **6–8 mentees**. Each week provides curated **Resources** (`RESOURCES.md`), a focused **Assignment** (`ASSIGNMENT.md`), and working code/tests that integrate into the final Week 4 Streamlit application.
 
-## Weekly Checkpoints
-- **Week 1:** Student runs `week1_baseline.py`, explains SSIM & die alignment, and distinguishes optical AOI from electrical testing.
-- **Week 2:** Student evaluates defect classification & overkill reduction on the 8-pair synthetic OSAT benchmark.
-- **Week 3:** Student runs wafer-map spatial yield analysis + XAI deltas and documents failure cases.
-- **Week 4:** Student demonstrates end-to-end Streamlit app + JSON/HTML export with zero fabricated metrics.
+## Weekly Cadence
+- **Week 1:** Golden-die alignment, CLAHE, SSIM, and AOI overkill awareness.
+- **Week 2:** Packaging defect classification, overkill filtering, and quantitative benchmarking.
+- **Week 3:** Wafer-map spatial yield analytics and XAI region explanations.
+- **Week 4:** Full integration in `final_application/app.py`, JSON/HTML report verification, and live team demo.

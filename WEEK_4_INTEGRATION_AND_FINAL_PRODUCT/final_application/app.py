@@ -5,7 +5,6 @@ from datetime import datetime, timezone
 from pathlib import Path
 import sys
 import cv2
-import matplotlib.pyplot as plt
 import numpy as np
 import streamlit as st
 
@@ -156,11 +155,12 @@ if "ss_output" in st.session_state:
         if wy and wafer_map is not None:
             w1, w2 = st.columns([1, 1])
             with w1:
-                fig, ax = plt.subplots(figsize=(4, 4))
-                ax.imshow(wafer_map, cmap="viridis")
-                ax.set_title(f"{wafer_choice} ({wy.dominant_pattern})")
-                ax.axis("off")
-                st.pyplot(fig)
+                # Render crisp color-coded wafer map via OpenCV (0=pass green, 1=fail red, -1=outside navy)
+                vis = np.full((*wafer_map.shape, 3), (15, 23, 42), dtype=np.uint8)
+                vis[wafer_map == 0] = (52, 211, 153)
+                vis[wafer_map == 1] = (239, 68, 68)
+                vis_large = cv2.resize(vis, (384, 384), interpolation=cv2.INTER_NEAREST)
+                st.image(vis_large, caption=f"{wafer_choice} ({wy.dominant_pattern}) — Green: Pass | Red: Fail", use_container_width=True)
             with w2:
                 st.json(wy.to_dict())
     with t4:
