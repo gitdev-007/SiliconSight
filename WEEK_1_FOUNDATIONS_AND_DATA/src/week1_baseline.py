@@ -33,6 +33,8 @@ def run_week1_pipeline(
     obs_in = normalize_illumination_clahe(obs) if normalize else obs
 
     res = inspect_die_pair(ref_in, obs_in, difference_threshold=threshold, min_region_area=min_area, align=align)
+    # TODO (Mentee Task): Sweep difference_threshold across [20, 35, 50] on lighting_overkill
+    # and rotation_shift pairs, then record your SSIM and region counts in SUBMISSION.md.
     report = build_report(res, ref, obs, lot_id="SILICONSIGHT-WEEK1")
 
     out_dir.mkdir(parents=True, exist_ok=True)

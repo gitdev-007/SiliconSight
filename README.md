@@ -8,18 +8,20 @@ SiliconSight is an open-source, CPU-friendly **Semiconductor Packaging (OSAT) Au
 
 ---
 
-## 4-Week Collaborative Structure
+## Mentor–Mentee Workflow (Assign → Submit Feedback → Grade)
 
-Each week contains curated **Resources** (`RESOURCES.md`), a concrete **Assignment** (`ASSIGNMENT.md`), and runnable code/tests that build directly into the Week 4 final application:
+1. **Resources & Assignment:** Each week contains `RESOURCES.md` (to study) and `ASSIGNMENT.md` (tasks to build).
+2. **Mentee Submission & Feedback:** Mentees work on a branch (`week-X/<name>`), fill out `WEEK_X_.../SUBMISSION.md`, and open a Pull Request.
+3. **Mentor Automated Grading:** Run `python scripts/grade_submission.py --week <1|2|3|4> --check-filled` (or `--all` for full integration) to test code, run unit tests, and validate submissions.
 
-| Week | Folder | Milestone | Resources & Assignment |
-|---|---|---|---|
-| **Week 1** | `WEEK_1_FOUNDATIONS_AND_DATA/` | Golden-die ORB alignment, CLAHE & SSIM baseline | [Resources](WEEK_1_FOUNDATIONS_AND_DATA/RESOURCES.md) · [Assignment](WEEK_1_FOUNDATIONS_AND_DATA/ASSIGNMENT.md) |
-| **Week 2** | `WEEK_2_DEFECT_DETECTION_AND_CLASSIFICATION/` | Defect classification & AOI overkill filtering | [Resources](WEEK_2_DEFECT_DETECTION_AND_CLASSIFICATION/RESOURCES.md) · [Assignment](WEEK_2_DEFECT_DETECTION_AND_CLASSIFICATION/ASSIGNMENT.md) |
-| **Week 3** | `WEEK_3_YIELD_ANALYTICS_AND_EXPLAINABILITY/` | Wafer-map spatial yield & XAI local evidence | [Resources](WEEK_3_YIELD_ANALYTICS_AND_EXPLAINABILITY/RESOURCES.md) · [Assignment](WEEK_3_YIELD_ANALYTICS_AND_EXPLAINABILITY/ASSIGNMENT.md) |
-| **Week 4** | `WEEK_4_INTEGRATION_AND_FINAL_PRODUCT/` | Integrated Streamlit product & JSON/HTML export | [Resources](WEEK_4_INTEGRATION_AND_FINAL_PRODUCT/RESOURCES.md) · [Assignment](WEEK_4_INTEGRATION_AND_FINAL_PRODUCT/ASSIGNMENT.md) |
+| Week | Folder | Resources, Assignment & Submission |
+|---|---|---|
+| **Week 1** | `WEEK_1_FOUNDATIONS_AND_DATA/` | [Resources](WEEK_1_FOUNDATIONS_AND_DATA/RESOURCES.md) · [Assignment](WEEK_1_FOUNDATIONS_AND_DATA/ASSIGNMENT.md) · [Submission](WEEK_1_FOUNDATIONS_AND_DATA/SUBMISSION.md) |
+| **Week 2** | `WEEK_2_DEFECT_DETECTION_AND_CLASSIFICATION/` | [Resources](WEEK_2_DEFECT_DETECTION_AND_CLASSIFICATION/RESOURCES.md) · [Assignment](WEEK_2_DEFECT_DETECTION_AND_CLASSIFICATION/ASSIGNMENT.md) · [Submission](WEEK_2_DEFECT_DETECTION_AND_CLASSIFICATION/SUBMISSION.md) |
+| **Week 3** | `WEEK_3_YIELD_ANALYTICS_AND_EXPLAINABILITY/` | [Resources](WEEK_3_YIELD_ANALYTICS_AND_EXPLAINABILITY/RESOURCES.md) · [Assignment](WEEK_3_YIELD_ANALYTICS_AND_EXPLAINABILITY/ASSIGNMENT.md) · [Submission](WEEK_3_YIELD_ANALYTICS_AND_EXPLAINABILITY/SUBMISSION.md) |
+| **Week 4** | `WEEK_4_INTEGRATION_AND_FINAL_PRODUCT/` | [Resources](WEEK_4_INTEGRATION_AND_FINAL_PRODUCT/RESOURCES.md) · [Assignment](WEEK_4_INTEGRATION_AND_FINAL_PRODUCT/ASSIGNMENT.md) · [Submission](WEEK_4_INTEGRATION_AND_FINAL_PRODUCT/SUBMISSION.md) |
 
-See [docs/STUDENT_GUIDE.md](docs/STUDENT_GUIDE.md) for collaborative module ownership and [docs/MENTOR_GUIDE.md](docs/MENTOR_GUIDE.md) for weekly checkpoints.
+See [docs/MENTOR_GUIDE.md](docs/MENTOR_GUIDE.md) and [docs/STUDENT_GUIDE.md](docs/STUDENT_GUIDE.md).
 
 ---
 
@@ -35,9 +37,7 @@ python scripts/create_sample_data.py
 streamlit run app.py
 ```
 
-## Run Weekly Milestones & Tests
-- **Week 1:** `python WEEK_1_FOUNDATIONS_AND_DATA/src/week1_baseline.py`
-- **Week 2:** `python WEEK_2_DEFECT_DETECTION_AND_CLASSIFICATION/src/week2_defect_classifier.py` and `python WEEK_2_DEFECT_DETECTION_AND_CLASSIFICATION/src/evaluate_week2.py`
-- **Week 3:** `python WEEK_3_YIELD_ANALYTICS_AND_EXPLAINABILITY/src/week3_yield_and_xai.py`
-- **Week 4 App:** `streamlit run app.py`
-- **Full Test Suite:** `pytest -v`
+## Mentor Grading & Test Commands
+- **Grade All Weeks:** `python scripts/grade_submission.py --all`
+- **Grade a Mentee PR (checks `SUBMISSION.md` is filled):** `python scripts/grade_submission.py --week 1 --check-filled`
+- **Run Full Test Suite:** `pytest -v`

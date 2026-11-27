@@ -1,20 +1,11 @@
-# Week 4 Assignment — Full System Integration & Demo Release
+# Week 4 Assignment — Final Product Integration & Release
 
-Based on [RESOURCES.md](RESOURCES.md), complete the final collaborative integration:
-
-### Tasks
-1. **End-to-End Integration Verification:**
-   Run `streamlit run app.py` and verify all 5 dashboard tabs (`Before & After AOI`, `Defects & XAI`, `Wafer-Map Yield`, `Inspection History`, `Export Reports`) across:
-   - Bundled Demo Die
-   - All 8 scenarios in Synthetic OSAT Benchmark
-   - Custom uploaded die images
-2. **Report Export Verification:**
-   Download and inspect `siliconsight_report.json`, `siliconsight_report.html` (verify Print-to-PDF layout), and `siliconsight_annotated.png`.
-3. **Full CI Regression Check:**
-   Run `pytest -v` and `python scripts/run_inspection.py` from the repository root and confirm zero broken imports or missing assets.
-4. **Final Team Demo:**
-   Prepare a unified 7-minute walkthrough showing the Week 1 -> Week 4 architecture, measured benchmarks (zero fabricated numbers), and live app demo.
-
-### Acceptance Criteria
-- `pytest -v` passes 100%.
-- `streamlit run app.py` launches cleanly on CPU with no external paid APIs.
+1. **Study the material** in [RESOURCES.md](RESOURCES.md).
+2. **Integrate & Test the Final App:**
+   - Launch `streamlit run app.py` and verify all 5 tabs (`Before & After AOI`, `Defects & XAI`, `Wafer-Map Yield`, `Inspection History`, `Export Reports`).
+   - Export `siliconsight_report.json`, `siliconsight_report.html`, and `siliconsight_annotated.png`.
+3. **Submit Final Team Feedback:** Fill in [SUBMISSION.md](SUBMISSION.md).
+4. **Verify Entire Project Before Final PR:**
+   ```bash
+   python scripts/grade_submission.py --all
+   ```
