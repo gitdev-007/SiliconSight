@@ -45,13 +45,12 @@
 - **Environment Setup:**
   ```powershell
   git clone https://github.com/gitdev-007/SiliconSight.git
+  cd SiliconSight
   python -m venv .venv
   .\.venv\Scripts\Activate.ps1
   python -m pip install --upgrade pip
   pip install -r requirements-dev.txt
-  pip install -e .
-  python scripts/create_sample_data.py
-  pytest -v
+  python -c "import cv2, skimage, streamlit, pytest; print('Setup OK!')"
   ```
 - **Refreshers:** [NumPy Quickstart](https://numpy.org/doc/stable/user/quickstart.html) · [OpenCV-Python Tutorials](https://docs.opencv.org/4.x/d6/d00/tutorial_py_root.html) · [Git Branching & PR Workflow](https://docs.github.com/en/get-started/using-git/about-git)
 
